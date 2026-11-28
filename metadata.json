@@ -1,0 +1,6 @@
+{
+  "name": "Tablero de Aprovisionamiento",
+  "description": "Visualizador de tareas por cola de aprovisionamiento y prioridad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
